@@ -1,0 +1,5 @@
+python-telegram-bot==21.3
+gigachat==0.1.36
+sentence-transformers==3.0.0
+numpy
+python-dotenv==1.0.1
